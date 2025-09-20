@@ -107,7 +107,7 @@ For current status and changes, see the project README and releases.
 ## Need Help?
 
 - Browse the rest of this wiki for:
-  - Admin guide
-  - Developer guide and API usage
-  - Mechanics and energy types
-  - Custom managers
+  - [Admin guide](https://github.com/Jadiefication/RedstoneFlux/wiki/Admin-Guide)
+  - [Developer guide and API usage](https://github.com/Jadiefication/RedstoneFlux/wiki/Developer-Guide-and-API-Usage)
+  - [Mechanics and energy types](https://github.com/Jadiefication/RedstoneFlux/wiki/Mechanics-and-Energy-Types)
+  - [Custom managers](https://github.com/Jadiefication/RedstoneFlux/wiki/Custom-Managers)
