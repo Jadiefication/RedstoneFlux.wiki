@@ -1,3 +1,12 @@
+> \[!IMPORTANT]
+>
+> ## Advanced Users
+>
+> **This section of the tutorial is for advanced users.**
+>
+> Make sure you have read the previous tutorials and fully understand the core concepts before continuing.
+
+
 # Custom Managers
 
 This page explains how to extend RedstoneFlux by adding custom managers that participate in the energy lifecycle.
